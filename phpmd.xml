@@ -31,13 +31,6 @@
     <rule ref="rulesets/naming.xml">
         <exclude name="ShortVariable"/>
         <exclude name="LongVariable"/>
-        <exclude name="LongMethodName"/>
-    </rule>
-    <!-- Descriptive PHPUnit test_* methods predate PHPMD 3's new length rule. -->
-    <rule ref="rulesets/naming.xml/LongMethodName">
-        <properties>
-            <property name="exceptions" value="test_*"/>
-        </properties>
     </rule>
     <rule ref="rulesets/unusedcode.xml">
         <exclude name="UnusedFormalParameter"/>
