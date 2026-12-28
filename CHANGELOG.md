@@ -6,6 +6,10 @@ versioning follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Security
+
+- Update the development lockfile to clear 34 Composer security advisories in `egulias/email-validator`, `guzzlehttp/guzzle`, `league/commonmark`, `nesbot/carbon`, `symfony/error-handler`, `symfony/http-foundation`, `symfony/http-kernel`, `symfony/mailer`, `symfony/mime`, `symfony/routing`. Package constraints are unchanged.
+
 ## [4.0.0] - 2026-09-06
 
 Major quality and correctness release for Laravel 12/13 + MongoDB event
