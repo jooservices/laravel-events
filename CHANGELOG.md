@@ -9,7 +9,10 @@ versioning follows [Semantic Versioning](https://semver.org/).
 ### Changed
 
 - Support `jooservices/dto` v4 alongside v3; the local PHP image installs `ext-mbstring` for v4.
-- Refresh the locked dependencies with patched releases; Composer audit reports no advisories.
+
+### Security
+
+- Update the development lockfile to clear 34 Composer security advisories in `egulias/email-validator`, `guzzlehttp/guzzle`, `league/commonmark`, `nesbot/carbon`, `symfony/error-handler`, `symfony/http-foundation`, `symfony/http-kernel`, `symfony/mailer`, `symfony/mime`, `symfony/routing`. Package constraints are unchanged.
 
 ## [4.0.0] - 2026-09-06
 
